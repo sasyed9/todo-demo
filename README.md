@@ -1,3 +1,3 @@
 # To-Do App Demo
-A simple Python CLI to-do list app demonstrating Git branching and rebasing.
-Version: 1.0
+A Python CLI to-do list app with task management features.
+Version: 1.1
